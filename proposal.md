@@ -26,6 +26,10 @@ Fit each visit with its own baseline, background, centroid trend and time uncert
 
 Claim repeatability only if the combined deficit excludes zero at three sigma, all three individual estimates have the same sign, and no one visit or alternate baseline removes the result. Otherwise report individual estimates, a combined interval conditional on a shared depth, and a 95% upper bound on recurring absorption. Publish spectra, optical comparison curves, exposure windows and injection/recovery notebooks. Citizen observers contributing optical curves can check whether an individual timing offset persists across sites.
 
+## Sky position
+
+The map marks WASP-12 at ICRS right ascension 97.636653° and declination +29.672295° (catalog position at epoch J2000.0). The host star and its transiting planet share this unresolved pointing. [SIMBAD catalog position](https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WASP-12)
+
 ## Scientific starting points
 
 - [Fossati et al., original near-UV transit measurements](https://doi.org/10.1088/2041-8205/714/2/L222)
