@@ -1,0 +1,10 @@
+{
+  "frame": "ICRS",
+  "targets": [
+    {
+      "name": "WASP-12",
+      "ra_deg": 97.636653,
+      "dec_deg": 29.672295
+    }
+  ]
+}
